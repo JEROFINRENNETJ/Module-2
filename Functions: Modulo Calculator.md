@@ -12,8 +12,28 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+```python
+def result(a, b):
+    return a % b
+
+a = int(input())
+b = int(input())
+print(result(a, b))
+```
 
 ## Output
 
+Sample input:
+```text
+17
+5
+```
+
+Sample output:
+```text
+2
+```
+
 ## Result
+
+The Python program produced the expected output for the sample run.
